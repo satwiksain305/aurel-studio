@@ -1,0 +1,144 @@
+@import "tailwindcss";
+:root {
+  --ivory: #f5f2eb;
+  --charcoal: #252722;
+  --taupe: #a69a86;
+  --olive: #68715b;
+  --sand: #d8c7b2;
+  --paper: #fcf9f3;
+  --surface: #f1ebe1;
+  --action: #43451b;
+  --hover: #303312;
+  --sage: #50674b;
+  --sage-hover: #3e553b;
+  --leaf: #e6ebdc;
+  --field-border: #837665;
+  --border: #dcd3c6;
+  --focus: #855200;
+  --spacing-unit: 0.5rem;
+  --gap: clamp(14px, 1.45vw, 26px);
+  --space: clamp(42px, 3.8vw, 64px);
+  --radius: 14px;
+  --small: clamp(13px, 1vw, 16px);
+  --label: clamp(14px, 1.1vw, 17px);
+}
+html {
+  scroll-padding-top: 96px;
+}
+body {
+  font:
+    500 clamp(15px, 1.15vw, 18px)/1.5 var(--body),
+    Arial,
+    sans-serif;
+  background: var(--paper);
+  color: var(--charcoal);
+}
+.wrap {
+  width: min(88%, 1430px);
+  margin-inline: auto;
+}
+h1,
+h2,
+.brand {
+  font-family: var(--display), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.041em;
+  line-height: 1;
+  color: #191a12;
+}
+h1 {
+  font-size: clamp(54px, 5vw, 86px);
+  line-height: 0.94;
+}
+h2 {
+  font-size: clamp(36px, 3.1vw, 54px);
+  line-height: 1.06;
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+h3 {
+  font-weight: 750;
+}
+.eyebrow {
+  font-size: clamp(11px, 0.82vw, 14px);
+  letter-spacing: 0.26em;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--action);
+  margin-bottom: 10px;
+}
+.btn,
+.textlink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: var(--small);
+  font-weight: 750;
+  min-height: 44px;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.btn {
+  --action: var(--sage);
+  --hover: var(--sage-hover);
+  padding: 0 1.25em;
+  min-height: clamp(46px, 3.45vw, 58px);
+  background: var(--action);
+  color: white;
+  border-radius: 6px;
+}
+.btn:hover {
+  background: var(--hover);
+}
+.secondary {
+  background: #fffaf486;
+  border: 1px solid #60523d70;
+  color: #202013;
+}
+.secondary:hover {
+  background: var(--paper);
+}
+.btn svg:last-child,
+.textlink svg {
+  transition: transform 220ms ease-out;
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  :is(.btn, .textlink):hover svg:last-child {
+    transform: translateX(3px);
+  }
+}
+.textlink:hover,
+footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+button,
+summary {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px white;
+}
+:is(input, select, textarea, button):focus-visible {
+  scroll-margin-block: 14px;
+}
+[aria-busy="true"] {
+  cursor: progress;
+  opacity: 0.7;
+}
+.skip {
+  position: fixed;
+  top: -100px;
+  z-index: 99;
+  background: white;
+  padding: 12px;
+}
+.skip:focus {
+  top: 4px;
+}

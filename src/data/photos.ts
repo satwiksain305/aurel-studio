@@ -1,0 +1,22 @@
+export const captions = {
+  quiet: "A curved sofa below a staircase and double-height windows",
+  earth: "A marble island and oak stools against terracotta walls",
+  urban: "A glass meeting room beside a bright office corridor",
+  hero: "Ivory seating and an oak coffee table overlooking the garden",
+  "living-room": "Linen sofa beneath abstract art beside a sunlit tree",
+  kitchen: "Olive cabinetry and marble breakfast bar",
+  bedroom: "Pendant lights framing an oak headboard",
+  "dining-room": "Round dining table with cane chairs by garden windows",
+  "home-office": "Walnut desk with a brass lamp and open shelving",
+  estimate: "Cane chairs and ceramics at a sunny breakfast table",
+  consultation: "A palm casting shadows across a quiet seating nook",
+  "sage-bedroom": "Sage upholstered bed with a fluted oak side table",
+  copper: "Copper pans and a generous worktop under a kitchen window",
+  study: "Window desk with a cane chair and shelves within reach",
+  banquette: "Built-in bench and walnut table under a sculptural pendant",
+  workstations: "Oak desks along a bank of windows beside glass partitions",
+  meeting: "Oval meeting table with olive chairs and acoustic wall panels",
+  reception: "A soft seating group beside a fluted oak reception desk",
+  samples: "Woven fabric, timber and stone samples on a floor plan",
+};
+export type PhotoKey = keyof typeof captions;

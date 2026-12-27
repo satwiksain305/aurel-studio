@@ -1,0 +1,24 @@
+node_modules/
+.next/
+out/
+build/
+.npm-cache/
+.vercel/
+# Private demonstration visuals. Supply approved originals for public copies.
+public/images/*
+!public/images/README.md
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+credentials*.json
+*service-account*.json
+secrets/
+.DS_Store
+Thumbs.db
