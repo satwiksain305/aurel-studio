@@ -5,13 +5,15 @@
 | Use | Status | Minimum owner action |
 |---|---|---|
 | Private development | Local application and dedicated database verified with synthetic requests. | Use the local preview for review. Keep private files in the workspace. |
-| Public source | Approved for publication. The public copy excludes demonstration images and screenshots. | Make the empty GitHub repository available to the connected account. |
-| Public portfolio | Personal demonstration using browser validation. Image display clearance and deployment verification are pending. | Confirm permission to display the supplied reference and generated visuals, or provide replacements with display rights. Keep the fictional studio and illustrative rates labelled. |
+| Public source | Published on main. The public copy excludes demonstration images and screenshots. | Review the [source repository](https://github.com/satwiksain305/aurel-studio). |
+| Public portfolio | Personal demonstration using browser validation. The owner confirmed display permission for the generated visuals and mobile crop. | Keep the fictional studio and illustrative rates labelled. Review the public link after verification. |
 | Commercial delivery | Customization guide and migration prepared. | Approve client brand, service content, rates, monitored contacts, privacy text, storage region, access, retention and deletion. Supply redistribution rights for every delivered asset. Arrange a device and screen reader review. |
 
-The 19 concept images and derived mobile crop require separate permission for website display and redistribution. Keep screenshots private until cleared. Replace low-resolution project covers with 1440×900 originals, gallery images with 1800×1200 originals and the consultation background with a 2400×800 image. See the [asset inventory](ASSET_MANIFEST.md).
+The owner confirmed website display for 19 concept images and the derived mobile crop. Redistribution and commercial clearance remain separate. Keep screenshots private until cleared. Replace low-resolution project covers with 1440×900 originals, gallery images with 1800×1200 originals and the consultation background with a 2400×800 image. See the [asset inventory](ASSET_MANIFEST.md).
 
 ## Personal portfolio on Vercel
+
+The Aurel Studio Hobby project uses Next.js, Node 22, npm ci and npm run build. Portfolio mode is configured for preview and production. The project has no database secrets. The public website requires approved images in the deployment upload. The GitHub source alone renders fallbacks.
 
 1. Use the approved free personal workspace. Confirm the plan and usage limits. The first deployment can receive a public production domain. Check the exact files and asset permissions before uploading. Use the Next.js preset, Node 22, npm ci and npm run build. For a direct upload use only the reviewed Git tree and individually approved image files. Exclude local environment files, caches and test records. [Deployment behavior](https://vercel.com/docs/cli/deploy)
 2. Set PORTFOLIO_DEMO to 1 at build and runtime. Omit the Supabase settings, ENQUIRY_ORIGIN and SITE_URL. Both forms validate locally and the server rejects POST with 403. Keep the fictional identity and demo notices visible. The free link should work in a signed-out browser. For a private preview instead, verify Vercel Authentication before sending any files and test anonymous denial on each URL. [Deployment protection](https://vercel.com/docs/deployment-protection)
