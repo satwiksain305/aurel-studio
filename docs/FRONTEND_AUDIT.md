@@ -66,6 +66,21 @@ The final six runs had median accessibility and best practices scores of 100 and
 - Deferring Zod and its resolver until focus or submission reduced the first run's script transfers from 213 kB to 184 kB. The server still renders the form. Script evaluation and Next.js startup accounted for substantial long tasks. The trace groups hydration with other framework work. Native lazy loading still fetched nine below-fold images near the viewport. Room and project images now have low fetch priority.
 - The desktop wheel handler is gated by pointer, viewport and motion preferences. GSAP loads on intersection. The mobile startup requests excluded Lenis. A desktop wheel test and a live reduced-motion change passed. The next performance investigation should isolate hydration and the photo overlay on a representative phone.
 
+## Public portfolio · hosted Lighthouse
+
+Lighthouse 12.8.2 ran in headless Edge 159 against the [public Vercel site](https://aurel-studio-liard.vercel.app/). Home mobile uses the median of three runs. Other entries are single runs. Times are milliseconds. These lab tests use a public demo with local validation.
+
+| Page | Profile | Performance | Accessibility | Best practices | SEO | LCP | TBT | CLS |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Home | Mobile | 71 | 100 | 100 | 66 | 2825 | 1013 | 0 |
+| Home | Desktop | 97 | 100 | 100 | 92 | 736 | 127 | 0 |
+| Urban Harmony | Mobile | 75 | 100 | 100 | 66 | 1827 | 568 | 0 |
+| Urban Harmony | Desktop | 99 | 100 | 100 | 66 | 580 | 82 | 0 |
+| Contact | Mobile | 76 | 100 | 100 | 66 | 1497 | 1144 | 0.001 |
+| Contact | Desktop | 99 | 100 | 100 | 92 | 731 | 88 | 0 |
+
+Mobile Home scored 71, 64 and 81. Its median LCP improved from 3618 to 2825 ms compared with Phase 6B. Blocking time increased from 306 to 1013 ms. The slowest trace included a 2191 ms unattributed task. A framework script also appeared in both repeat traces. This variation limits attribution to hosting or code. Check a physical phone before further changes. The public robots file returned HTTP 200 with Disallow: / throughout. Lighthouse reported crawlability or robots issues under the intentional indexing block.
+
 ## Remaining release checks
 
 Test with real phones, Safari, Firefox, a screen reader, keyboard zoom and approved full-resolution images. Confirm rights for all [19 demonstration assets](ASSET_MANIFEST.md). Keep the preview blocked from crawlers until a public origin is approved. Run the separate [integration checks](TESTING_STRATEGY.md) after Phase 4. A clean automated scan cannot establish complete accessibility or production readiness.

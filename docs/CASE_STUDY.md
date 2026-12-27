@@ -2,6 +2,8 @@
 
 **Self-initiated concept project · Fictional Hyderabad studio · Synthetic enquiries only**
 
+The [public portfolio](https://aurel-studio-liard.vercel.app/) demonstrates validation with sample inputs. The full-stack version was verified separately against hosted Supabase. [Hosted measurements](FRONTEND_AUDIT.md)
+
 ## Portfolio description
 
 I built Aurel Studio to help homeowners and commercial clients explore interiors by room, compare services and estimate a budget before requesting a consultation. The Next.js and TypeScript application connects 21 responsive pages to a Supabase enquiry workflow. Visitors can close a gallery, return to their filtered projects and continue from an estimate without re-entering their choices.

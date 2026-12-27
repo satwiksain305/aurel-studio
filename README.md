@@ -1,8 +1,10 @@
 # Aurel Studio
 
+[Open the public portfolio](https://aurel-studio-liard.vercel.app/) · [Case study](docs/CASE_STUDY.md) · [Release checks](docs/RELEASE.md)
+
 A responsive portfolio and consultation preview for a fictional interior design studio in Hyderabad. A visitor can start with a room, inspect a concept, compare services and estimate a budget in rupees. The template keeps studio settings, photographs and project copy separate from reusable pages.
 
-**Local full-stack project.** Both forms submit to a Next.js endpoint which stores validated requests through a Supabase database function. The endpoint fails closed without server credentials. Use only synthetic inputs during testing. Rates and the privacy policy are illustrative. See the [deployment readiness report](docs/PRODUCTION_READINESS.md).
+**Public portfolio.** Both forms validate sample details in the browser. The hosted demo rejects writes. The full-stack configuration connects a Next.js endpoint to a restricted Supabase database function. Use only synthetic inputs during testing. Rates and the privacy policy are illustrative. See the [deployment readiness report](docs/PRODUCTION_READINESS.md).
 
 ## Run locally
 

@@ -2,6 +2,8 @@
 
 The 19 AI-generated demonstration visuals and one mobile crop in [public/images](../public/images/) share the same rights review. The approved reference guided their art direction. No client originals, stock licences or evidence of redistribution rights were supplied. Keep the concepts labelled and confirm rights before commercial use or packaging.
 
+The owner confirmed display permission for the public portfolio website. The 20 hosted files matched their local originals. Redistribution and commercial delivery require separate clearance. The public source omits these files and the screenshot set.
+
 Current dimensions are measured source pixels. The replacement sizes below are suggested starting points for new originals. Screens can display a different crop depending on the breakpoint.
 
 ## Phase 2 · homepage and shared images
